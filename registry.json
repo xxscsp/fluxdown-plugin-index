@@ -3,60 +3,142 @@
     {
       "id": "m3u8-resolver@cocolight",
       "repo": "cocolight/fluxdown-plugin-m3u8",
-      "tags": ["resolver", "hls", "m3u8", "dash", "video", "quality", "adblock", "subscription", "ytdlp"]
+      "tags": [
+        "resolver",
+        "hls",
+        "m3u8",
+        "dash",
+        "video",
+        "quality",
+        "adblock",
+        "subscription",
+        "ytdlp"
+      ]
     },
     {
       "id": "accountdl@accountdl",
       "repo": "zerx-lab/fluxdown-plugin-accountdl",
-      "tags": ["resolver", "netdisk", "bilibili", "pixiv", "cnki", "cookie"]
+      "tags": [
+        "resolver",
+        "netdisk",
+        "bilibili",
+        "pixiv",
+        "cnki",
+        "cookie"
+      ]
     },
     {
       "id": "musicdl@musicdl",
       "repo": "zerx-lab/fluxdown-plugin-musicdl",
-      "tags": ["resolver", "music", "audio", "lyrics"]
+      "tags": [
+        "resolver",
+        "music",
+        "audio",
+        "lyrics"
+      ]
     },
     {
       "id": "gulanthys@bilibili-bangumi",
       "repo": "gulanthys/fluxdown-bilibili-bangumi",
-      "formerRepos": ["gulanthys/FluxDown-plugin"],
-      "formerIds": ["fluxdown@bilibili-bangumi"],
-      "tags": ["resolver", "video", "bilibili", "bangumi", "subscription"]
+      "formerRepos": [
+        "gulanthys/FluxDown-plugin"
+      ],
+      "formerIds": [
+        "fluxdown@bilibili-bangumi"
+      ],
+      "tags": [
+        "resolver",
+        "video",
+        "bilibili",
+        "bangumi",
+        "subscription"
+      ]
     },
     {
       "id": "gulanthys@anime-archive",
       "repo": "gulanthys/fluxdown-anime-archive",
-      "formerIds": ["fluxdown@anime-archive"],
-      "tags": ["archive", "anime", "classification"]
+      "formerIds": [
+        "fluxdown@anime-archive"
+      ],
+      "tags": [
+        "archive",
+        "anime",
+        "classification"
+      ]
     },
     {
       "id": "hoohcool@hf-accel",
       "repo": "hoohcool/fluxdown-plugin-hf-accel",
-      "tags": ["resolver", "huggingface", "mirror", "download", "accelerator"]
+      "tags": [
+        "resolver",
+        "huggingface",
+        "mirror",
+        "download",
+        "accelerator"
+      ]
     },
     {
       "id": "community@m3u8-pro",
       "repo": "Ouyangyouzi/fluxdown-m3u8-pro",
-      "tags": ["resolver", "hls", "m3u8", "video", "filename", "quality"]
+      "tags": [
+        "resolver",
+        "hls",
+        "m3u8",
+        "video",
+        "filename",
+        "quality"
+      ]
     },
     {
       "id": "myderr@quark-share",
       "repo": "myderr/fluxdown-quark-share",
-      "tags": ["resolver", "quark", "cloud-drive", "share"]
+      "tags": [
+        "resolver",
+        "quark",
+        "cloud-drive",
+        "share"
+      ]
     },
     {
       "id": "gulanthys@fluxdown-douyin",
       "repo": "gulanthys/fluxdown-douyin",
-      "tags": ["resolver", "video", "douyin", "live"]
+      "tags": [
+        "resolver",
+        "video",
+        "douyin",
+        "live"
+      ]
     },
     {
       "id": "g9wp@filename-sanitizer",
       "repo": "g9wp/FluxFnameSan",
-      "tags": ["filename", "sanitizer"]
+      "tags": [
+        "filename",
+        "sanitizer"
+      ]
     },
     {
       "id": "ancho5515@smart-range",
       "repo": "Ancho5515/fluxdown-plugin-smart-range",
-      "tags": ["interceptor", "http", "range", "download", "accelerator"]
+      "tags": [
+        "interceptor",
+        "http",
+        "range",
+        "download",
+        "accelerator"
+      ]
+    },
+    {
+      "id": "fluxdown@github-helper",
+      "repo": "xxscsp/github-helper",
+      "tags": [
+        "resolver",
+        "github",
+        "accelerator",
+        "mirror",
+        "download",
+        "search"
+      ]
     }
   ]
 }
